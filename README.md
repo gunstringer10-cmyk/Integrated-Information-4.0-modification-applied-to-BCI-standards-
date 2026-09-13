@@ -1,11 +1,15 @@
 This project covers the modification of Integrated Information Theory in its fourth edition. The modification itself is rooted in creating a framework that is able to be applied to the brain-computer interface (BCI). It proves that IIT 4.0 can be grounded in physical substrates by providing new exclusive formulas based on the characteristics of the BCI. It is better to bring real BCI characteristics to determine Phi of the real world technology, though hypothetical results are possible as well, the model counts them too. 
 # Recommended paraeters for test: 
 * Number of channels: 3072
+* Number of channels used: 3072
+* Bits: 16
+* Seconds: 1
 * Sampling rate: 18.6
 * Power consumption: 750
 * Total system size: 23×18.5×2 (length-width-height)
 * Implant weight: 15
-* Link: https://pmc.ncbi.nlm.nih.gov/articles/PMC6914248/ 
+* Material density: 2.33
+* Link for most of the parameters: https://pmc.ncbi.nlm.nih.gov/articles/PMC6914248/ 
 # Intellectual Property & Copyright Notice
 This software implementation and modified algorithm are registered intellectual property.
 * Copyright Registration No.: 2026687630
