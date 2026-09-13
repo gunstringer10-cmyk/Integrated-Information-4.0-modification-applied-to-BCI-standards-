@@ -1,1 +1,8 @@
 This project covers the modification of Integrated Information Theory in its fourth edition. The modification itself is rooted in creating a framework that is able to be applied to the brain-computer interface (BCI). It proves that IIT 4.0 can be grounded in physical substrates by providing new exclusive formulas based on the characteristics of the BCI. It is better to bring real BCI characterists to determine Phi of the real world technology, though hypothetical results are possible as well, the model counts them too. 
+# Intellectual Property & Copyright Notice
+This software implementation and modified algorithm are registered intellectual property.
+* Copyright Registration No.: 2026687630
+* Rightsholder: Biryukov Egor
+* Registration Date: 10 September 2026
+* Status: Protected by Official State Copyright Registration
+All rights reserved. The source code, algorithm architecture, and mathematical models contained in this repository are protected by copyright law. Public access is provided solely for academic review. Commercial use, redistribution, or modification without explicit written authorization is strictly prohibited.
