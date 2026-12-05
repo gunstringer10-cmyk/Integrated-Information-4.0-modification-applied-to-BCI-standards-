@@ -6,10 +6,10 @@ This project covers the modification of Integrated Information Theory in its fou
 * Iavdd: 4.06 - 5.57 for non-invasive, 1.33 - 11.3 for invasive 
 * I_dvdd: 0.54 - 0.56 for non-invasive, 0 - 0 for invasive 
 * Temperature: 35 for non-invasive, 25 for invasive 
-* Bandswidth: 65 - 2000 for non-invasive, 1000 - 10000 for invasive 
+* Bandwidth: 65 - 2000 for non-invasive, 1000 - 10000 for invasive 
 * V_dd: 5 for non-invasive, 3.3 for invasive 
 * Link to the article: https://zenodo.org/records/24846130
-* # For parameters not explicitly specified in the manufacturers' datasheets (such as nominal target and frequency values), standard literature constants were held fixed across both architectures.
+# For parameters not explicitly specified in the manufacturers' datasheets (such as nominal target and frequency values), standard literature constants were held fixed across both architectures.
 # Intellectual Property & Copyright Notice
 This software implementation and modified algorithm are registered intellectual property.
 * Copyright Registration No.: 2026687630
