@@ -8,7 +8,7 @@ This project covers the modification of Integrated Information Theory in its fou
 * Temperature: 35 Celsius for non-invasive, 25 Celsius for invasive 
 * Bandwidth: 65 Hz - 2000 Hz for non-invasive, 1000 Hz - 10000 Hz for invasive 
 * V_dd: 5 V for non-invasive, 3.3 V for invasive 
-#For parameters not explicitly specified in the manufacturers' datasheets (such as nominal target and frequency values), standard literature constants were held fixed across both architectures.
+* For parameters not explicitly specified in the manufacturers' datasheets (such as nominal target and frequency values), standard literature constants were held fixed across both architectures.
 # Intellectual Property & Copyright Notice
 This software implementation and modified algorithm are registered intellectual property.
 * Copyright Registration No.: 2026687630
